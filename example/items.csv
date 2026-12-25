@@ -1,0 +1,22 @@
+title,points,sprint,added,started,done
+Log in with email,5,Sprint 1,2026-03-02,2026-03-02,2026-03-05
+Database for bookings,8,Sprint 1,2026-03-02,2026-03-03,2026-03-12
+List of test benches,3,Sprint 1,2026-03-02,2026-03-06,2026-03-10
+Set up automatic tests,3,Sprint 1,2026-03-02,2026-03-04,2026-03-06
+Book a bench,5,Sprint 2,2026-03-16,2026-03-16,2026-03-19
+Refuse double bookings,5,Sprint 2,2026-03-16,2026-03-19,2026-03-26
+Cancel a booking,3,Sprint 2,2026-03-16,2026-03-20,2026-03-23
+Fix wrong time zone,2,Sprint 2,2026-03-18,2026-03-18,2026-03-18
+Calendar view,8,Sprint 3,2026-03-30,2026-03-30,2026-04-13
+Email before a booking starts,3,Sprint 3,2026-03-30,2026-03-31,2026-04-02
+Filter by lab,3,Sprint 3,2026-03-30,2026-04-01,2026-04-07
+Log out after one hour,2,Sprint 3,2026-03-30,2026-04-08,2026-04-09
+Report broken bench,5,Sprint 4,2026-04-13,2026-04-13,2026-04-16
+Page for administrators,8,Sprint 4,2026-04-13,2026-04-14,2026-04-23
+Export bookings as CSV,3,Sprint 4,2026-04-13,2026-04-17,2026-04-21
+Fix slow start page,3,Sprint 4,2026-04-20,2026-04-20,2026-04-22
+Search,5,Sprint 4,2026-04-13,2026-04-22,
+Bookings that repeat every week,8,,,,
+Phone version,8,,,,
+German translation,3,,,,
+Statistics per bench,5,,,,
